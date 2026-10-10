@@ -1,0 +1,949 @@
+{
+  "lastUpdated": "2026-10-10T11:51:59.118Z",
+  "customers": [
+    {
+      "id": "CUST-001",
+      "name": "Rajesh Bishnoi",
+      "phone": "98123-45678",
+      "email": "rajesh.bishnoi@gmail.com",
+      "address": "House 42, Sector 14, Urban Estate, Hisar",
+      "createdAt": "2026-09-10T10:30:00Z",
+      "notes": "Regular business customer from CA firm"
+    },
+    {
+      "id": "CUST-002",
+      "name": "Pooja Verma",
+      "phone": "94162-88771",
+      "email": "pooja.verma89@outlook.com",
+      "address": "Near Old Bus Stand, Model Town, Hisar",
+      "createdAt": "2026-09-15T14:20:00Z",
+      "notes": "Teacher at DAV College, sensitive data on drive"
+    },
+    {
+      "id": "CUST-003",
+      "name": "Amit Saharan",
+      "phone": "99912-33445",
+      "email": "amit.saharan@techsoft.in",
+      "address": "Shop 5, Red Square Market, Hisar",
+      "createdAt": "2026-09-20T11:00:00Z",
+      "notes": "Software engineer, demands prompt delivery"
+    },
+    {
+      "id": "CUST-004",
+      "name": "Suresh Kumar Gupta",
+      "phone": "98960-91234",
+      "email": "skgupta.traders@yahoo.in",
+      "address": "Auto Market, Hansi Gate, Hisar",
+      "createdAt": "2026-09-28T16:45:00Z",
+      "notes": "Grain market trader, 3 billing laptops in firm"
+    },
+    {
+      "id": "CUST-005",
+      "name": "Vikram Sheoran",
+      "phone": "89501-77221",
+      "email": "vikram.sheoran@gmail.com",
+      "address": "Defence Colony, Barwala Road, Hisar",
+      "createdAt": "2026-10-02T09:15:00Z",
+      "notes": "College student, gaming laptop"
+    },
+    {
+      "id": "CUST-006",
+      "name": "Dr. Meenakshi Jindal",
+      "phone": "98125-66110",
+      "email": "dr.jindalclinic@gmail.com",
+      "address": "Jindal Hospital Road, Hisar",
+      "createdAt": "2026-10-04T12:00:00Z",
+      "notes": "OPD management laptop, backup required first"
+    },
+    {
+      "id": "CUST-TEST",
+      "name": "TEST CUSTOMER",
+      "phone": "98000-00000",
+      "email": "test.customer@aroralaptop.com",
+      "address": "Shop Test Bench, Computer Market, Hisar",
+      "createdAt": "2026-10-01T10:00:00Z",
+      "notes": "Preserved test customer record for system testing and data audit verification"
+    }
+  ],
+  "technicians": [
+    {
+      "id": "TECH-001",
+      "name": "Verma Chip Level Care",
+      "phone": "98120-77665",
+      "specialty": "Motherboard BGA, PCH replacement & power IC tracing",
+      "address": "Basement 3, Nehru Complex, Hisar",
+      "totalJobsSent": 14,
+      "activeJobs": 1,
+      "totalPaid": 21500,
+      "pendingDue": 1800
+    },
+    {
+      "id": "TECH-002",
+      "name": "Apex Display & Hinge Works",
+      "phone": "94165-22334",
+      "specialty": "Laser panel cof bonding & magnesium body welding",
+      "address": "Shop 19, Old Grain Market, Hisar",
+      "totalJobsSent": 9,
+      "activeJobs": 1,
+      "totalPaid": 11200,
+      "pendingDue": 650
+    },
+    {
+      "id": "TECH-003",
+      "name": "Sharma BGA Solutions",
+      "phone": "98111-99882",
+      "specialty": "Dedicated NVIDIA GPU reballing & Apple Silicon PMIC",
+      "address": "Wazirpur Industrial Area, New Delhi (Courier Service)",
+      "totalJobsSent": 6,
+      "activeJobs": 0,
+      "totalPaid": 16800,
+      "pendingDue": 0
+    }
+  ],
+  "repairs": [
+    {
+      "id": "ALH-1041",
+      "customerId": "CUST-001",
+      "customerName": "Rajesh Bishnoi",
+      "customerPhone": "98123-45678",
+      "deviceType": "Laptop",
+      "brand": "Lenovo",
+      "model": "ThinkPad T490 (Core i5 8th Gen)",
+      "serialNumber": "PF2K89M0",
+      "customerComplaint": "Complete dead after rain moisture; charging orange light blinks once then turns off",
+      "diagnosis": "Primary 19V rail shorted to ground through ceramic capacitor near charging MOSFET PQ301. PCH warm on DC supply.",
+      "physicalCondition": "Minor scuffs on top lid, keyboard intact, no cracks.",
+      "accessoriesReceived": [
+        "Original 65W Type-C Lenovo Charger",
+        "Targus Carry Sleeve"
+      ],
+      "photos": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80"
+      ],
+      "estimatedCost": 3800,
+      "advancePayment": 1000,
+      "remainingAmount": 2800,
+      "receivedDate": "2026-10-02T10:15:00Z",
+      "expectedDeliveryDate": "2026-10-05T17:00:00Z",
+      "status": "Sent To Outside Technician",
+      "currentLocation": "Outside Technician",
+      "notes": "Customer requires urgently for GST filing. Needs specialized BGA equipment.",
+      "assignedTechnician": "Verma Chip Level Care",
+      "outsideDispatch": {
+        "id": "DISP-089",
+        "jobId": "ALH-1041",
+        "technicianName": "Verma Chip Level Care",
+        "technicianPhone": "98120-77665",
+        "faultDescription": "Dead motherboard, 19V rail shorted, check PQ301 and charging IC BQ25700",
+        "sentDate": "2026-10-02T15:30:00Z",
+        "expectedReturnDate": "2026-10-05T14:00:00Z",
+        "partsSent": "Motherboard only with original RAM stick",
+        "estimatedCharges": 1800,
+        "status": "Overdue",
+        "notes": "Called technician yesterday; waiting on imported PWM controller."
+      },
+      "partsUsed": [],
+      "history": [
+        {
+          "id": "HIST-101",
+          "timestamp": "2026-10-02T10:15:00Z",
+          "actor": "Sunil Arora (Shop Owner)",
+          "action": "Intake Created",
+          "details": "Device received, job sheet generated. Advance ₹1,000 received via UPI.",
+          "newStatus": "Received"
+        },
+        {
+          "id": "HIST-102",
+          "timestamp": "2026-10-02T12:00:00Z",
+          "actor": "Deepak (Bench Tech)",
+          "action": "Diagnosis Done",
+          "details": "Short circuit detected on B+ rail. Motherboard dismounted for chip level inspection.",
+          "previousStatus": "Received",
+          "newStatus": "Diagnosis"
+        },
+        {
+          "id": "HIST-103",
+          "timestamp": "2026-10-02T15:30:00Z",
+          "actor": "Sunil Arora (Shop Owner)",
+          "action": "Dispatched to Outside Technician",
+          "details": "Sent to Verma Chip Level Care for micro-soldering and power rail injection test.",
+          "previousStatus": "Diagnosis",
+          "newStatus": "Sent To Outside Technician"
+        }
+      ],
+      "warrantyDays": 30
+    },
+    {
+      "id": "ALH-1042",
+      "customerId": "CUST-002",
+      "customerName": "Pooja Verma",
+      "customerPhone": "94162-88771",
+      "deviceType": "Laptop",
+      "brand": "Dell",
+      "model": "Inspiron 3511 (Core i3 11th Gen)",
+      "serialNumber": "DL-99238-X",
+      "customerComplaint": "Left hinge broken out of plastic palmrest, display bezel cracked, screen flickering when moved",
+      "diagnosis": "Hinge brackets snapped from screw brass nuts in palmrest. LVDS display cable pinched at hinge juncture.",
+      "physicalCondition": "Broken hinge corner, display top bezel separated by 1cm.",
+      "accessoriesReceived": [
+        "Original 45W Barrel Pin Charger"
+      ],
+      "photos": [],
+      "estimatedCost": 2400,
+      "advancePayment": 500,
+      "remainingAmount": 1900,
+      "receivedDate": "2026-10-06T11:30:00Z",
+      "expectedDeliveryDate": "2026-10-09T18:00:00Z",
+      "status": "Sent To Outside Technician",
+      "currentLocation": "Outside Technician",
+      "notes": "Sent to Apex Display for brass nut fabrication and laser bonding",
+      "assignedTechnician": "Apex Display & Hinge Works",
+      "outsideDispatch": {
+        "id": "DISP-090",
+        "jobId": "ALH-1042",
+        "technicianName": "Apex Display & Hinge Works",
+        "technicianPhone": "94165-22334",
+        "faultDescription": "Palmrest brass screw nut reconstruct & replace pinch-damaged 30-pin LVDS EDP cable",
+        "sentDate": "2026-10-06T14:00:00Z",
+        "expectedReturnDate": "2026-10-09T12:00:00Z",
+        "partsSent": "Complete unit with charger",
+        "estimatedCharges": 650,
+        "status": "Sent",
+        "notes": "Demanded heavy epoxy reinforcement for school teacher durability"
+      },
+      "partsUsed": [
+        {
+          "name": "Dell 3511 30-Pin FHD EDP Cable",
+          "cost": 450,
+          "quantity": 1
+        }
+      ],
+      "history": [
+        {
+          "id": "HIST-201",
+          "timestamp": "2026-10-06T11:30:00Z",
+          "actor": "Sunil Arora",
+          "action": "Intake Created",
+          "details": "Physical hinge damage registered. Advance ₹500 paid in Cash.",
+          "newStatus": "Received"
+        },
+        {
+          "id": "HIST-202",
+          "timestamp": "2026-10-06T14:00:00Z",
+          "actor": "Sunil Arora",
+          "action": "Sent to Outside Technician",
+          "details": "Handed over to Apex Display for palmrest mold repair.",
+          "previousStatus": "Received",
+          "newStatus": "Sent To Outside Technician"
+        }
+      ],
+      "warrantyDays": 60
+    },
+    {
+      "id": "ALH-1043",
+      "customerId": "CUST-005",
+      "customerName": "Vikram Sheoran",
+      "customerPhone": "89501-77221",
+      "deviceType": "Laptop",
+      "brand": "ASUS",
+      "model": "TUF Gaming F15 (RTX 3050)",
+      "serialNumber": "ASUS-FX506-441",
+      "customerComplaint": "Loud buzzing noise from right fan, heating up to 98°C and thermal throttling while playing Valorant",
+      "diagnosis": "GPU blower fan bearing dried and seized. Heavy lint blockage in copper heatsink fins. Thermal paste completely chalked.",
+      "physicalCondition": "Good condition, light dust in speaker grilles.",
+      "accessoriesReceived": [
+        "Original 180W ASUS Power Brick"
+      ],
+      "photos": [],
+      "estimatedCost": 1500,
+      "advancePayment": 500,
+      "remainingAmount": 1000,
+      "receivedDate": "2026-10-07T16:00:00Z",
+      "expectedDeliveryDate": "2026-10-08T18:00:00Z",
+      "status": "Repair In Shop",
+      "currentLocation": "Workshop Bench 1",
+      "notes": "Customer asked for premium Arctic MX-4 thermal compound",
+      "assignedTechnician": "Deepak Bench Tech",
+      "partsUsed": [
+        {
+          "name": "ASUS TUF F15 GPU Fan 5V 0.5A",
+          "cost": 650,
+          "quantity": 1
+        },
+        {
+          "name": "Arctic MX-4 High-Performance Paste (Application)",
+          "cost": 200,
+          "quantity": 1
+        }
+      ],
+      "history": [
+        {
+          "id": "HIST-301",
+          "timestamp": "2026-10-07T16:00:00Z",
+          "actor": "Sunil Arora",
+          "action": "Device Intake",
+          "details": "Customer complaint of thermal throttling noted. Advance ₹500 received.",
+          "newStatus": "Received"
+        },
+        {
+          "id": "HIST-302",
+          "timestamp": "2026-10-08T09:30:00Z",
+          "actor": "Deepak (Bench Tech)",
+          "action": "Work Started in Workshop",
+          "details": "Disassembled thermal module, replacing noisy GPU fan and deep cleaning radiator fins.",
+          "previousStatus": "Received",
+          "newStatus": "Repair In Shop"
+        }
+      ],
+      "warrantyDays": 90
+    },
+    {
+      "id": "ALH-1044",
+      "customerId": "CUST-003",
+      "customerName": "Amit Saharan",
+      "customerPhone": "99912-33445",
+      "deviceType": "MacBook",
+      "brand": "Apple",
+      "model": "MacBook Air M1 (2020)",
+      "serialNumber": "FVFGK9L2Q05D",
+      "customerComplaint": "Liquid spill on trackpad and spacebar; 4 keys not registering, battery showing Service Recommended",
+      "diagnosis": "Top case keyboard membrane shorted. Original 49.9Wh battery degraded to 68% health after surge.",
+      "physicalCondition": "Clean aluminium body, slight adhesive mark on lid bottom.",
+      "accessoriesReceived": [
+        "Apple 30W Type-C Adapter with MagSafe Cable"
+      ],
+      "photos": [],
+      "estimatedCost": 7500,
+      "advancePayment": 3000,
+      "remainingAmount": 4500,
+      "receivedDate": "2026-10-03T11:00:00Z",
+      "expectedDeliveryDate": "2026-10-08T16:00:00Z",
+      "status": "Testing",
+      "currentLocation": "Workshop Bench 2",
+      "notes": "Replacement OEM top case keyboard installed and original quality M1 battery fitted.",
+      "assignedTechnician": "Sunil Arora",
+      "partsUsed": [
+        {
+          "name": "MacBook Air M1 A2337 OEM Battery",
+          "cost": 3600,
+          "quantity": 1
+        },
+        {
+          "name": "MacBook Air A2337 Keyboard Assembly",
+          "cost": 1800,
+          "quantity": 1
+        }
+      ],
+      "history": [
+        {
+          "id": "HIST-401",
+          "timestamp": "2026-10-03T11:00:00Z",
+          "actor": "Sunil Arora",
+          "action": "Intake Registered",
+          "details": "MacBook water damage ticket created. Advance ₹3,000 paid via UPI.",
+          "newStatus": "Received"
+        },
+        {
+          "id": "HIST-402",
+          "timestamp": "2026-10-04T10:00:00Z",
+          "actor": "Deepak",
+          "action": "Ultrasonic Bath & Parts Installed",
+          "details": "Logic board cleaned with 99% IPA. New battery and keyboard calibrated.",
+          "previousStatus": "Waiting For Parts",
+          "newStatus": "Returned"
+        },
+        {
+          "id": "HIST-403",
+          "timestamp": "2026-10-08T10:00:00Z",
+          "actor": "Sunil Arora",
+          "action": "Post-Repair Bench Stress Test",
+          "details": "Battery cycle counter running 1. Cinebench and keyboard key tester all passed 100%.",
+          "previousStatus": "Returned",
+          "newStatus": "Testing"
+        }
+      ],
+      "warrantyDays": 90
+    },
+    {
+      "id": "ALH-1045",
+      "customerId": "CUST-004",
+      "customerName": "Suresh Kumar Gupta",
+      "customerPhone": "98960-91234",
+      "deviceType": "Laptop",
+      "brand": "HP",
+      "model": "HP 15s (Ryzen 5 5500U)",
+      "serialNumber": "CND2184XZ1",
+      "customerComplaint": "Very slow booting taking 5 minutes; needs fast SSD and RAM upgrade for Tally Prime and busy season",
+      "diagnosis": "Old 1TB 5400RPM Seagate HDD at 100% disk usage. 4GB single channel RAM maxed out. Clean motherboard interior.",
+      "physicalCondition": "Good commercial condition, all ports working.",
+      "accessoriesReceived": [
+        "Original HP 45W Smart Blue Pin Charger"
+      ],
+      "photos": [],
+      "estimatedCost": 3800,
+      "advancePayment": 2000,
+      "remainingAmount": 1800,
+      "receivedDate": "2026-10-07T14:30:00Z",
+      "expectedDeliveryDate": "2026-10-08T12:00:00Z",
+      "status": "Ready For Delivery",
+      "currentLocation": "Delivery Counter",
+      "notes": "Cloned Tally data and company masters from old HDD to high-speed NVMe SSD.",
+      "assignedTechnician": "Deepak Bench Tech",
+      "partsUsed": [
+        {
+          "name": "Kingston NV2 512GB NVMe M.2 SSD",
+          "cost": 2300,
+          "quantity": 1
+        },
+        {
+          "name": "Crucial 8GB DDR4 3200MHz SODIMM",
+          "cost": 1100,
+          "quantity": 1
+        }
+      ],
+      "history": [
+        {
+          "id": "HIST-501",
+          "timestamp": "2026-10-07T14:30:00Z",
+          "actor": "Sunil Arora",
+          "action": "Device Intake for Upgrade",
+          "details": "512GB NVMe + 8GB RAM upgrade requested. ₹2,000 advance in cash.",
+          "newStatus": "Received"
+        },
+        {
+          "id": "HIST-502",
+          "timestamp": "2026-10-07T18:00:00Z",
+          "actor": "Deepak",
+          "action": "Hardware Installed & OS Cloned",
+          "details": "Installed Kingston NV2 512GB SSD + Crucial 8GB RAM. Boot time reduced from 300s to 12s.",
+          "previousStatus": "Repair In Shop",
+          "newStatus": "Testing"
+        },
+        {
+          "id": "HIST-503",
+          "timestamp": "2026-10-08T09:00:00Z",
+          "actor": "Sunil Arora",
+          "action": "Ready for Customer Pickup",
+          "details": "SMS & WhatsApp alert sent to Suresh Gupta. Device wrapped and placed on pickup shelf.",
+          "previousStatus": "Testing",
+          "newStatus": "Ready For Delivery"
+        }
+      ],
+      "warrantyDays": 180
+    },
+    {
+      "id": "ALH-1040",
+      "customerId": "CUST-006",
+      "customerName": "Dr. Meenakshi Jindal",
+      "customerPhone": "98125-66110",
+      "deviceType": "Laptop",
+      "brand": "Dell",
+      "model": "Latitude 3400 (Core i5 8th Gen)",
+      "serialNumber": "DL-LAT-88410",
+      "customerComplaint": "Display broken after patient accidentally dropped bag; lines and black ink blotch on LCD",
+      "diagnosis": "Cracked 14.0 inch Slim 30-Pin Matte IPS panel. Back cover hinges undamaged.",
+      "physicalCondition": "Dented edge near headphone jack, panel cracked.",
+      "accessoriesReceived": [
+        "Charger"
+      ],
+      "photos": [],
+      "estimatedCost": 3200,
+      "advancePayment": 3200,
+      "remainingAmount": 0,
+      "receivedDate": "2026-09-29T10:00:00Z",
+      "expectedDeliveryDate": "2026-09-30T17:00:00Z",
+      "deliveredDate": "2026-09-30T16:45:00Z",
+      "status": "Delivered",
+      "currentLocation": "Delivered to Customer",
+      "notes": "Fitted genuine BOE 14.0\" Full HD IPS non-glare panel with 6 months warranty.",
+      "assignedTechnician": "Deepak",
+      "partsUsed": [
+        {
+          "name": "14.0\" Slim 30-Pin FHD Matte IPS Panel",
+          "cost": 2400,
+          "quantity": 1
+        }
+      ],
+      "history": [
+        {
+          "id": "HIST-601",
+          "timestamp": "2026-09-29T10:00:00Z",
+          "actor": "Sunil Arora",
+          "action": "Intake Registered",
+          "details": "Screen replacement job created. Full payment ₹3,200 received via UPI.",
+          "newStatus": "Received"
+        },
+        {
+          "id": "HIST-602",
+          "timestamp": "2026-09-29T15:30:00Z",
+          "actor": "Deepak",
+          "action": "Panel Fitted & Tested",
+          "details": "Replaced with BOE FHD IPS panel. Color gamut and viewing angles verified.",
+          "previousStatus": "Repair In Shop",
+          "newStatus": "Ready For Delivery"
+        },
+        {
+          "id": "HIST-603",
+          "timestamp": "2026-09-30T16:45:00Z",
+          "actor": "Sunil Arora",
+          "action": "Handed Over to Customer",
+          "details": "Delivered to Dr. Jindal. Printed Invoice INV-2026-088 issued with 6 months warranty card.",
+          "previousStatus": "Ready For Delivery",
+          "newStatus": "Delivered"
+        }
+      ],
+      "warrantyDays": 180
+    },
+    {
+      "id": "ALH-1046",
+      "customerId": "CUST-001",
+      "customerName": "Rajesh Bishnoi",
+      "customerPhone": "98123-45678",
+      "deviceType": "Desktop",
+      "brand": "Custom PC",
+      "model": "Accounts Tally Tower (i3 10th Gen)",
+      "serialNumber": "DESK-HISAR-09",
+      "customerComplaint": "Powers on for 3 seconds then restarts in loop; no display on VGA/HDMI monitor",
+      "diagnosis": "Awaiting initial SMPS and RAM diagnostic tests on bench.",
+      "physicalCondition": "Dusty cabinet, all fans spinning.",
+      "accessoriesReceived": [
+        "Cabinet only without power cable"
+      ],
+      "photos": [],
+      "estimatedCost": 1200,
+      "advancePayment": 0,
+      "remainingAmount": 1200,
+      "receivedDate": "2026-10-08T09:45:00Z",
+      "expectedDeliveryDate": "2026-10-09T17:00:00Z",
+      "status": "Received",
+      "currentLocation": "Workshop Bench 1",
+      "notes": "Intake taken today morning.",
+      "partsUsed": [],
+      "history": [
+        {
+          "id": "HIST-701",
+          "timestamp": "2026-10-08T09:45:00Z",
+          "actor": "Sunil Arora",
+          "action": "Intake Registered",
+          "details": "Tally server tower received for boot loop inspection.",
+          "newStatus": "Received"
+        }
+      ],
+      "warrantyDays": 30
+    }
+  ],
+  "inventory": [
+    {
+      "id": "INV-LAP-01",
+      "category": "Laptop",
+      "brand": "Lenovo",
+      "model": "ThinkPad T480 Corporate Edition",
+      "serialNumber": "PF1M92Q4",
+      "specs": {
+        "cpu": "Intel Core i5-8350U (Quad Core 3.6GHz)",
+        "ram": "16GB DDR4 2400MHz Dual Channel",
+        "storage": "512GB NVMe M.2 SSD",
+        "gpu": "Intel UHD Graphics 620",
+        "condition": "Refurbished Grade A"
+      },
+      "purchasePrice": 17500,
+      "salePrice": 23500,
+      "quantity": 3,
+      "minStockAlert": 2,
+      "supplier": "Nehru Place Wholesale Hub, New Delhi",
+      "warrantyPeriod": "6 Months Shop Warranty",
+      "photos": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80"
+      ],
+      "createdAt": "2026-09-18T10:00:00Z",
+      "notes": "Dual battery healthy backup 4+ hours. Magnesium body."
+    },
+    {
+      "id": "INV-LAP-02",
+      "category": "Laptop",
+      "brand": "Dell",
+      "model": "Latitude 5420 Business Ultrabook",
+      "serialNumber": "DL-LAT-5420-77",
+      "specs": {
+        "cpu": "Intel Core i5-1145G7 vPro (11th Gen)",
+        "ram": "16GB DDR4 3200MHz",
+        "storage": "512GB PCIe Gen4 NVMe SSD",
+        "gpu": "Intel Iris Xe Graphics",
+        "condition": "Refurbished Grade A"
+      },
+      "purchasePrice": 23000,
+      "salePrice": 29900,
+      "quantity": 2,
+      "minStockAlert": 1,
+      "supplier": "Om Infotech, Chandigarh",
+      "warrantyPeriod": "6 Months Shop Warranty",
+      "photos": [],
+      "createdAt": "2026-09-25T11:00:00Z",
+      "notes": "Backlit keyboard, Type-C Thunderbolt 4, FHD IPS display."
+    },
+    {
+      "id": "INV-LAP-03",
+      "category": "Laptop",
+      "brand": "HP",
+      "model": "Victus Gaming 15-fa0000",
+      "serialNumber": "HP-VIC-98214",
+      "specs": {
+        "cpu": "Intel Core i5-12450H (8 Cores 12 Threads)",
+        "ram": "16GB DDR4 3200MHz",
+        "storage": "512GB NVMe Gen4 SSD",
+        "gpu": "NVIDIA GeForce RTX 3050 4GB GDDR6",
+        "condition": "Brand New"
+      },
+      "purchasePrice": 49500,
+      "salePrice": 56999,
+      "quantity": 1,
+      "minStockAlert": 1,
+      "supplier": "Redington India Ltd (Official HP Distributor)",
+      "warrantyPeriod": "1 Year HP On-Site Warranty",
+      "photos": [],
+      "createdAt": "2026-10-01T15:00:00Z",
+      "notes": "144Hz IPS display, Performance Blue box packed."
+    },
+    {
+      "id": "INV-PART-01",
+      "category": "RAM",
+      "brand": "Samsung / Crucial",
+      "model": "8GB DDR4 3200MHz SODIMM Laptop RAM",
+      "purchasePrice": 950,
+      "salePrice": 1450,
+      "quantity": 14,
+      "minStockAlert": 5,
+      "supplier": "Supreme Computers Delhi",
+      "warrantyPeriod": "3 Years Manufacturer Warranty",
+      "photos": [],
+      "createdAt": "2026-09-01T10:00:00Z"
+    },
+    {
+      "id": "INV-PART-02",
+      "category": "RAM",
+      "brand": "Crucial",
+      "model": "16GB DDR4 3200MHz SODIMM Laptop RAM",
+      "purchasePrice": 1950,
+      "salePrice": 2650,
+      "quantity": 6,
+      "minStockAlert": 4,
+      "supplier": "Supreme Computers Delhi",
+      "warrantyPeriod": "3 Years Manufacturer Warranty",
+      "photos": [],
+      "createdAt": "2026-09-01T10:00:00Z"
+    },
+    {
+      "id": "INV-PART-03",
+      "category": "SSD",
+      "brand": "Kingston",
+      "model": "NV2 512GB M.2 NVMe PCIe 4.0 SSD",
+      "purchasePrice": 2150,
+      "salePrice": 2850,
+      "quantity": 9,
+      "minStockAlert": 4,
+      "supplier": "Supreme Computers Delhi",
+      "warrantyPeriod": "3 Years Replacement Warranty",
+      "photos": [],
+      "createdAt": "2026-09-05T12:00:00Z"
+    },
+    {
+      "id": "INV-PART-04",
+      "category": "SSD",
+      "brand": "Kingston / Crucial",
+      "model": "1TB M.2 NVMe Gen4 High-Speed SSD",
+      "purchasePrice": 3800,
+      "salePrice": 4750,
+      "quantity": 3,
+      "minStockAlert": 2,
+      "supplier": "Supreme Computers Delhi",
+      "warrantyPeriod": "3 Years Replacement Warranty",
+      "photos": [],
+      "createdAt": "2026-09-05T12:00:00Z"
+    },
+    {
+      "id": "INV-PART-05",
+      "category": "Charger",
+      "brand": "Dell OEM",
+      "model": "65W Type-C Original Adapter with Cord",
+      "purchasePrice": 1100,
+      "salePrice": 1650,
+      "quantity": 5,
+      "minStockAlert": 3,
+      "supplier": "Tech Source Delhi",
+      "warrantyPeriod": "1 Year Replacement Warranty",
+      "photos": [],
+      "createdAt": "2026-09-10T14:00:00Z"
+    },
+    {
+      "id": "INV-PART-06",
+      "category": "Charger",
+      "brand": "Lenovo OEM",
+      "model": "65W Round Yellow Pin ThinkPad Charger",
+      "purchasePrice": 650,
+      "salePrice": 1100,
+      "quantity": 7,
+      "minStockAlert": 3,
+      "supplier": "Tech Source Delhi",
+      "warrantyPeriod": "6 Months Warranty",
+      "photos": [],
+      "createdAt": "2026-09-10T14:00:00Z"
+    },
+    {
+      "id": "INV-PART-07",
+      "category": "Display",
+      "brand": "BOE / LG",
+      "model": "15.6\" Slim 30-Pin FHD (1920x1080) Matte IPS Panel",
+      "purchasePrice": 2400,
+      "salePrice": 3400,
+      "quantity": 2,
+      "minStockAlert": 3,
+      "supplier": "Apex Screen Lab Wholesale",
+      "warrantyPeriod": "6 Months Replacement Warranty",
+      "photos": [],
+      "createdAt": "2026-09-15T15:00:00Z"
+    },
+    {
+      "id": "INV-PART-08",
+      "category": "Battery",
+      "brand": "Dell OEM",
+      "model": "Dell 42Wh WDX0R 3-Cell Battery (Inspiron/Vostro)",
+      "purchasePrice": 1250,
+      "salePrice": 1950,
+      "quantity": 4,
+      "minStockAlert": 2,
+      "supplier": "Battery World Delhi",
+      "warrantyPeriod": "6 Months Warranty",
+      "photos": [],
+      "createdAt": "2026-09-18T16:00:00Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "INV-2026-088",
+      "invoiceNumber": "INV-2026-088",
+      "date": "2026-09-30T16:45:00Z",
+      "customerId": "CUST-006",
+      "customerName": "Dr. Meenakshi Jindal",
+      "customerPhone": "98125-66110",
+      "items": [
+        {
+          "name": "Dell Latitude 3400 Screen Replacement & Service",
+          "serialNumber": "DL-LAT-88410",
+          "quantity": 1,
+          "unitPrice": 3200,
+          "total": 3200,
+          "warranty": "6 Months Panel Warranty"
+        }
+      ],
+      "subtotal": 3200,
+      "discount": 0,
+      "tax": 0,
+      "totalAmount": 3200,
+      "amountReceived": 3200,
+      "balance": 0,
+      "paymentMethod": "UPI",
+      "notes": "Paid fully via Google Pay on job delivery"
+    },
+    {
+      "id": "INV-2026-089",
+      "invoiceNumber": "INV-2026-089",
+      "date": "2026-10-04T15:20:00Z",
+      "customerId": "CUST-004",
+      "customerName": "Suresh Kumar Gupta",
+      "customerPhone": "98960-91234",
+      "items": [
+        {
+          "inventoryId": "INV-LAP-01",
+          "name": "Lenovo ThinkPad T480 Corporate (i5 8th / 16GB / 512GB SSD)",
+          "serialNumber": "PF1M92Q4",
+          "quantity": 1,
+          "unitPrice": 23500,
+          "total": 23500,
+          "warranty": "6 Months Comprehensive Shop Warranty"
+        },
+        {
+          "inventoryId": "INV-PART-05",
+          "name": "Dell 65W Type-C Original Adapter with Cord",
+          "quantity": 1,
+          "unitPrice": 1650,
+          "total": 1650,
+          "warranty": "1 Year Warranty"
+        }
+      ],
+      "subtotal": 25150,
+      "discount": 650,
+      "tax": 0,
+      "totalAmount": 24500,
+      "amountReceived": 20000,
+      "balance": 4500,
+      "paymentMethod": "Bank Transfer",
+      "notes": "Customer promised to clear remaining ₹4,500 after festive billing on Monday."
+    },
+    {
+      "id": "INV-2026-090",
+      "invoiceNumber": "INV-2026-090",
+      "date": "2026-10-08T10:00:00Z",
+      "customerId": "CUST-003",
+      "customerName": "Amit Saharan",
+      "customerPhone": "99912-33445",
+      "items": [
+        {
+          "inventoryId": "INV-PART-03",
+          "name": "Kingston NV2 512GB M.2 NVMe PCIe 4.0 SSD",
+          "quantity": 1,
+          "unitPrice": 2850,
+          "total": 2850,
+          "warranty": "3 Years Manufacturer Warranty"
+        },
+        {
+          "inventoryId": "INV-PART-01",
+          "name": "Samsung 8GB DDR4 3200MHz SODIMM Laptop RAM",
+          "quantity": 1,
+          "unitPrice": 1450,
+          "total": 1450,
+          "warranty": "3 Years Warranty"
+        }
+      ],
+      "subtotal": 4300,
+      "discount": 200,
+      "tax": 0,
+      "totalAmount": 4100,
+      "amountReceived": 4100,
+      "balance": 0,
+      "paymentMethod": "UPI",
+      "notes": "Over the counter upgrade kit sale"
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-101",
+      "date": "2026-10-02T10:15:00Z",
+      "type": "Customer Advance",
+      "partyName": "Rajesh Bishnoi",
+      "partyPhone": "98123-45678",
+      "referenceId": "ALH-1041",
+      "amount": 1000,
+      "method": "UPI",
+      "status": "Completed",
+      "notes": "Advance for ThinkPad T490 motherboard diagnosis"
+    },
+    {
+      "id": "PAY-102",
+      "date": "2026-10-03T11:00:00Z",
+      "type": "Customer Advance",
+      "partyName": "Amit Saharan",
+      "partyPhone": "99912-33445",
+      "referenceId": "ALH-1044",
+      "amount": 3000,
+      "method": "UPI",
+      "status": "Completed",
+      "notes": "Advance for MacBook Air M1 top case & battery repair"
+    },
+    {
+      "id": "PAY-103",
+      "date": "2026-10-04T15:20:00Z",
+      "type": "Customer Sale",
+      "partyName": "Suresh Kumar Gupta",
+      "partyPhone": "98960-91234",
+      "referenceId": "INV-2026-089",
+      "amount": 20000,
+      "method": "Bank Transfer",
+      "status": "Partial",
+      "notes": "Partial payment on ThinkPad T480 sale; ₹4,500 pending"
+    },
+    {
+      "id": "PAY-104",
+      "date": "2026-10-06T11:30:00Z",
+      "type": "Customer Advance",
+      "partyName": "Pooja Verma",
+      "partyPhone": "94162-88771",
+      "referenceId": "ALH-1042",
+      "amount": 500,
+      "method": "Cash",
+      "status": "Completed",
+      "notes": "Advance for Dell Inspiron hinge laser rebuild"
+    },
+    {
+      "id": "PAY-105",
+      "date": "2026-10-07T14:30:00Z",
+      "type": "Customer Advance",
+      "partyName": "Suresh Kumar Gupta",
+      "partyPhone": "98960-91234",
+      "referenceId": "ALH-1045",
+      "amount": 2000,
+      "method": "Cash",
+      "status": "Completed",
+      "notes": "Advance for HP 15s SSD and RAM upgrade"
+    },
+    {
+      "id": "PAY-106",
+      "date": "2026-10-08T10:00:00Z",
+      "type": "Customer Sale",
+      "partyName": "Amit Saharan",
+      "partyPhone": "99912-33445",
+      "referenceId": "INV-2026-090",
+      "amount": 4100,
+      "method": "UPI",
+      "status": "Completed",
+      "notes": "Counter parts sale payment"
+    },
+    {
+      "id": "PAY-107",
+      "date": "2026-10-05T18:00:00Z",
+      "type": "Technician Payout",
+      "partyName": "Apex Display & Hinge Works",
+      "referenceId": "DISP-085",
+      "amount": 1400,
+      "method": "UPI",
+      "status": "Completed",
+      "notes": "Settled last week panel repair charges"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "EXP-01",
+      "date": "2026-10-01T10:00:00Z",
+      "category": "Rent",
+      "amount": 14000,
+      "recipient": "Subhash Chand (Shop Landlord)",
+      "paymentMethod": "Bank Transfer",
+      "notes": "October Shop 14 rent paid"
+    },
+    {
+      "id": "EXP-02",
+      "date": "2026-10-03T11:30:00Z",
+      "category": "Electricity",
+      "amount": 3850,
+      "recipient": "DHBVN Hisar Sub-Division",
+      "paymentMethod": "UPI",
+      "notes": "Workshop commercial meter electricity bill for Sept"
+    },
+    {
+      "id": "EXP-03",
+      "date": "2026-10-04T17:00:00Z",
+      "category": "Tools & Consumables",
+      "amount": 1150,
+      "recipient": "Electronic Tools Store Hisar",
+      "paymentMethod": "Cash",
+      "notes": "Soldering flux Amtech 559, copper desoldering wick, thermal pads"
+    },
+    {
+      "id": "EXP-04",
+      "date": "2026-10-05T14:30:00Z",
+      "category": "Transport",
+      "amount": 450,
+      "recipient": "TrackOn Courier Delhi-Hisar",
+      "paymentMethod": "Cash",
+      "notes": "Courier freight for motherboard batch parcel"
+    },
+    {
+      "id": "EXP-05",
+      "date": "2026-10-07T12:00:00Z",
+      "category": "Tea & Refreshment",
+      "amount": 650,
+      "recipient": "Ramu Tea Stall",
+      "paymentMethod": "UPI",
+      "notes": "Weekly workshop tea and customer refreshment bill"
+    }
+  ]
+}

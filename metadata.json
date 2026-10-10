@@ -1,0 +1,6 @@
+{
+  "name": "Laptop Shop Manager & Tracker - Arora Laptop Hisar",
+  "description": "Comprehensive workshop and sales management system for laptop repair tracking, outside technician dispatch, inventory, sales invoices, warranty, and customer history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
